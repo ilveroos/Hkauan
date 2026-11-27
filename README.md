@@ -1,8 +1,8 @@
-**# Olá, eu sou Harry! 👋
+**# Olá, eu sou ilvero! 👋
 
 ## Sobre Mim
 
-Sou um programador apaixonado com 17 anos. Desde os 8 anos, estou mergulhando no mundo da programação, sempre em busca de aprender e desenvolver novas habilidades. A tecnologia me fascina e adoro criar soluções que tornam a vida mais fácil e divertida.
+Sou um programador apaixonado com 19 anos. Desde os 8 anos, estou mergulhando no mundo da programação, sempre em busca de aprender e desenvolver novas habilidades. A tecnologia me fascina e adoro criar soluções que tornam a vida mais fácil e divertida.
 
 ## Habilidades
 
@@ -41,8 +41,7 @@ Meu objetivo é continuar aprimorando minhas habilidades e contribuir para proje
 
 Sinta-se à vontade para me contatar:
 
-- [Instagram](https://www.instagram.com/cwb_harryy)
-- [Whatsapp](+55 (041)98895-5734)
+- [Whatsapp](+55 (041)99857-2968)
 - Email: [harrisonkauandasilva@gmail.com](mailto:harrisonkauandasilva@gmail.com)
 
 ---
